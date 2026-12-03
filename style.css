@@ -1,0 +1,30 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 48rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #222;
+}
+
+#starred-list {
+  list-style: none;
+  padding: 0;
+}
+
+#starred-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+#starred-list a {
+  font-weight: 600;
+}
+
+#starred-list .description {
+  margin: 0.25rem 0;
+}
+
+#starred-list .starred-at {
+  font-size: 0.85rem;
+  color: #666;
+}

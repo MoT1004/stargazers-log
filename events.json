@@ -1,0 +1,26 @@
+[
+  {
+    "repository": "microsoft/vscode",
+    "url": "https://github.com/microsoft/vscode",
+    "description": "Visual Studio Code",
+    "starred_at": "2026-11-02T09:15:00Z"
+  },
+  {
+    "repository": "denoland/deno",
+    "url": "https://github.com/denoland/deno",
+    "description": "A modern runtime for JavaScript and TypeScript.",
+    "starred_at": "2026-11-18T18:42:00Z"
+  },
+  {
+    "repository": "golang/go",
+    "url": "https://github.com/golang/go",
+    "description": "The Go programming language",
+    "starred_at": "2026-11-25T07:03:00Z"
+  },
+  {
+    "repository": "facebook/react",
+    "url": "https://github.com/facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "starred_at": "2026-12-01T12:30:00Z"
+  }
+]
